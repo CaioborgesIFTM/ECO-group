@@ -1,0 +1,19 @@
+/* O conteúdo e o rodapé têm espaços próprios, inclusive com zoom. */
+.com-rodape-fixo {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+}
+.com-rodape-fixo > div#shell {
+  min-height: 0;
+  overflow: auto;
+}
+.com-rodape-fixo > div#rodape {
+  margin-block: 0;
+  padding-block: clamp(30px, 5vw, 65px);
+  max-height: 55vh;
+  max-height: 55dvh;
+  overflow: auto;
+}
